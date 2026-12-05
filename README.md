@@ -119,3 +119,7 @@ git push origin vX.Y.Z
 ```
 
 The tag runs the release workflow, which tests, builds, checks metadata, and publishes the wheel and sdist to PyPI.
+
+## License
+
+MIT. See `LICENSE`.
